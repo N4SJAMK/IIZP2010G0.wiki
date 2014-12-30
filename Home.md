@@ -1,7 +1,7 @@
 Example of project pages
 
 
-* Current Status
+* [Current Status ProjetTeam0](current-project-status-team0)
 * About Team
 * Project Plan
 * Project Timeline
