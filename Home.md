@@ -1,4 +1,4 @@
-Example of project pages
+Tämä on esimerkki mitä projektiryhmän sivustolta pitää löytyä!
 
 
 * [Current Status ProjetTeam0](current-project-status-team0)
