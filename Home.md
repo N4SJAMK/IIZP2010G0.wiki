@@ -2,7 +2,7 @@ Tämä on esimerkki mitä projektiryhmän sivustolta pitää löytyä!
 
 
 * [Tiimi0:n tilannekatsaus](current-project-status-team0)
-* [Tiimin esittely](https://github.com/I0233)
+* [Tiimin esittely]()
 * [Projektisuunnitelma]()
 * [Yleinen aikataulu]()
 * [Riskien hallintasuunnitelma]()
