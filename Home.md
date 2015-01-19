@@ -12,5 +12,6 @@ Tämä on esimerkki mitä projektiryhmän sivustolta pitää löytyä!
 * [Käyttöopas / User Guide]() 
 * [Muistiinpanot / Notes]()
 * [Muuta / Misc]()
+* [Tärkeimmät projektin käsitteet](about-most-important-concepts)
 
 Täydennä tarpeellisilla kohdilla kurssin aikana....
