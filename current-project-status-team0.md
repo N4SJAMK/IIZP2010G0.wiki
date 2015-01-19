@@ -30,7 +30,7 @@ Mitä on tehty
 8.1.2015
   *  Narsu siirtänyt aiemman materiaalin GitHub muotoon (1 vk töitä)
   *  Niko etsinyt GitHub materiaalit & linkkejä kurssia varten
-  *  Matti on tutustunut J. Huotarin materiaaleihin
+  *  Matti on tutustunut J. Huotarin materiaaleihin ja ryhtyy ohessa GIT-käyttäjäksi "step by step"..
 
 Mitä on suunniteltu tehtävän
 
