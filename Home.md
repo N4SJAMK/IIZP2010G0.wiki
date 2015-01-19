@@ -7,7 +7,7 @@ Tämä on esimerkki mitä projektiryhmän sivustolta pitää löytyä!
 * [Yleinen aikataulu]()
 * [Riskien hallintasuunnitelma]()
 * [Viestintäsuunnitelma]()
-* [Vaatimusmäärittely](about-requirement-specification)
+* [Vaatimusmäärittely/ Requirement Specification](about-requirement-specification)
 * [Suunnitteludokumentaati]()
 * [Käyttöopas]() 
 * [Muistiinpanot]()
