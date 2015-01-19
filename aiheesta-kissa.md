@@ -1,5 +1,5 @@
 	
-TJTSD51, Sisällönhallinta organisaatiossa
+### Sisällönhallinta organisaatiossa
 
 Tämä kurssi on digitaalisen median suuntautumisvaihtoehdon pakollinen syventävä kurssi, jonka laajuus on 6 opintopistettä.
 
