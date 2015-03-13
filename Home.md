@@ -3,8 +3,7 @@ Tämä on esimerkki mitä projektiryhmän sivustolta pitää löytyä!
 
 ![Välikatselmointi tehty...](http://s8.postimg.org/x97v8eeut/Chuck_Norris_Approved_74422481138.jpg)
 
-  * Narsun tekemä välikatselmointi suoritettu 13.3.2015
-  * Arvoin ryhmän dokumentaatiot - saatte elää !
+  * Narsun tekemä välikatselmointi suoritettu 13.3.2015. Ryhmänne voi jatkaa!
 
 * [Tiimi0:n tilannekatsaus](current-project-status-team0)
 * [Tiimin esittely / About the Team XXXXX]()
